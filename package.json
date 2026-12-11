@@ -1,0 +1,12 @@
+{
+  "name": "graf-zedelenebilirlik",
+  "version": "1.0.0",
+  "description": "Exact and heuristic computation of graph vulnerability parameters: toughness, integrity and rupture degree",
+  "type": "module",
+  "license": "MIT",
+  "author": "Burak Berk Şama",
+  "scripts": {
+    "test": "node tests/js/graph-vuln.mjs",
+    "verify": "python3 tests/python/graph_vuln_bruteforce.py"
+  }
+}
